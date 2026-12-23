@@ -1,74 +1,118 @@
-# 🌆 PROJECT: INFINITY CITY
+# INFINITY CITY
 
-### Beyond GTA 6. Beyond GTA 10. Beyond Imagination.
+### An Open-World Driving Game Prototype
 
-Welcome to **PROJECT: INFINITY CITY**, an ambitious 3D open-world driving game built with Unreal Engine 5.
+INFINITY CITY is an independent 3D driving game project developed using **Unreal Engine 5 and C++**.
 
-Our vision is to create a huge, exciting world filled with cars, exploration, customization and endless possibilities.
+The project aims to explore open-world environments, vehicle movement, city generation and driving gameplay.
 
-## 🚀 Features
+> Currently in early development.
 
-- 🌆 Procedurally generated city blocks
-- 🛣️ Large road network
-- 🚗 Driveable sports car
-- 🎥 Third-person follow camera
-- ⚡ Turbo boost
-- 🏎️ Arcade-style driving
-- 🌍 Open-world expansion planned
+## Overview
 
-## 🛠️ Technology
-
-- **Game Engine:** Unreal Engine 5.4
-- **Programming Language:** C++
+- **Project:** INFINITY CITY
+- **Genre:** Open-World / Driving
+- **Engine:** Unreal Engine 5.4
+- **Language:** C++
 - **Platform:** Windows PC
+- **Development Status:** Prototype
 
-## 🎮 Controls
+## Current Features
 
-| Key        | Action      |
-| ---------- | ----------- |
-| W / ↑      | Accelerate  |
-| S / ↓      | Reverse     |
-| A / ←      | Steer left  |
-| D / →      | Steer right |
-| Left Shift | Turbo boost |
-| Space      | Handbrake   |
-| R          | Reset car   |
+- Procedurally generated city blocks
+- Basic road network
+- Playable vehicle pawn
+- Third-person follow camera
+- Arcade-style driving mechanics
+- Acceleration and reverse
+- Steering and braking
+- Turbo boost
+- Vehicle reset
 
-## 📦 Installation
+## Controls
 
-1. Download or clone this repository.
-2. Install Unreal Engine 5.4.
-3. Install Visual Studio 2022 with C++ game development tools.
-4. Generate Visual Studio project files.
-5. Open `PROJECT_INFINITY_CITY.uproject`.
-6. Compile and press Play.
+| Key | Action |
+|---|---|
+| W / Up Arrow | Accelerate |
+| S / Down Arrow | Reverse |
+| A / Left Arrow | Steer Left |
+| D / Right Arrow | Steer Right |
+| Left Shift | Turbo Boost |
+| Space | Handbrake |
+| R | Reset Vehicle |
 
-## 🗺️ Development Roadmap
+## Technology Stack
+
+- Unreal Engine 5.4
+- C++
+- Visual Studio 2022
+- Unreal Engine development tools
+
+## Getting Started
+
+### Requirements
+
+- Windows PC
+- Unreal Engine 5.4
+- Visual Studio 2022
+- Game development with C++ workload
+- Windows SDK
+
+### Installation
+
+1. Clone or download this repository.
+2. Install the required development tools.
+3. Generate Visual Studio project files.
+4. Open `PROJECT_INFINITY_CITY.uproject`.
+5. Allow Unreal Engine to compile the project.
+6. Open the game and press Play.
+
+## Development Roadmap
 
 - [x] Initial Unreal Engine project
-- [x] Basic 3D city generation
-- [x] Driveable car prototype
-- [x] Follow camera
-- [ ] Advanced vehicle physics
-- [ ] Supercar customization
-- [ ] Traffic system
-- [ ] Pedestrians
-- [ ] Missions and challenges
-- [ ] Larger explorable world
-- [ ] Improved graphics and sound
+- [x] Basic procedural city generation
+- [x] Initial road network
+- [x] Basic vehicle movement
+- [x] Third-person camera
+- [ ] Improved vehicle physics
+- [ ] Vehicle customization
+- [ ] Traffic and AI vehicles
+- [ ] Pedestrian systems
+- [ ] Mission system
+- [ ] Expanded city environment
+- [ ] Audio and visual improvements
+- [ ] Save and loading system
 
-## 👨‍💻 Creator
+## Project Structure
 
-Created by **Sigma**.
+```text
+INFINITY-CITY/
+├── Config/
+├── Source/
+│   └── InfinityCity/
+│       ├── InfinityCity.cpp
+│       ├── InfinityCity.h
+│       ├── InfinityCityGameMode.cpp
+│       ├── InfinityCityGameMode.h
+│       ├── InfinityCityCarPawn.cpp
+│       └── InfinityCityCarPawn.h
+└── PROJECT_INFINITY_CITY.uproject
+```
 
-## ⚠️ Project Status
+## Project Status
 
-Early prototype. Features and visuals are under development.
+INFINITY CITY is an early-stage prototype.
 
-## ⭐ Our Vision
+The current build uses placeholder geometry and basic arcade vehicle movement. Features listed in the roadmap are planned, not yet implemented.
 
-We aren't just building a driving game.
+## Developer
 
-We're building INFINITY CITY.
+Created and developed by **Sigma**.
 
-**The city has no limits.**
+## License
+
+No license has been selected yet. All rights reserved by the project creator unless a license is added.
+
+---
+
+**INFINITY CITY — Building an open world, one update at a time.**
